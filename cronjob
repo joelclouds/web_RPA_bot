@@ -1,0 +1,3 @@
+# keep_website_up bot — runs daily 9 PM
+# Extends PythonAnywhere free-tier sites by clicking "Run until 1 month"
+0 21 * * * cd /home/joel/code_H/Python/Projects/Simple_Web_Bots/web_RPA_bot && ./main.py >> /tmp/cron.log 2>&1

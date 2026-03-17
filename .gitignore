@@ -1,0 +1,11 @@
+venv/
+.venv/
+*__pycache__/
+output/
+logs/
+*.log
+*.csv
+*.json
+*.jsonl
+*.swp
+*.bkp
